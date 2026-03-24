@@ -3,7 +3,9 @@ public class HelloWorld{
     System.out.println("Hello, World.");
     
     int number = 1;
-    int number = number + 3000000000;
+    number = number + 1000000000;
+    number = number + 1000000000;
+    number = number + 1000000000;
     System.out.println(number);
   }
 }
